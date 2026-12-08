@@ -129,7 +129,7 @@ int main() {
             std::cout << "Enter your guess (1-5): ";
             while (!(std::cin >> userChoice) || userChoice < 1 || userChoice > 5) {
                 std::cout << "Nope,
-Nuh Uh, Invalid input. Enter a number 1-5: ";
+Nuh uh, Invalid input. Enter a number 1-5: ";
                 std::cin.clear();
                 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
             }
