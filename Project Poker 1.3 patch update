@@ -63,7 +63,7 @@ int main() {
     int numPlayers;
     std::cout << "Enter number of players (2-6): ";
     if (!(std::cin >> numPlayers) || numPlayers < 2 || numPlayers > 6) {
-        std::cout << "❌ Invalid number of players. Exiting.\n";
+        std::cout << "Nope, Invalid number of players. Exiting.\n";
         return 1;
     }
 
@@ -128,7 +128,8 @@ int main() {
             int userChoice;
             std::cout << "Enter your guess (1-5): ";
             while (!(std::cin >> userChoice) || userChoice < 1 || userChoice > 5) {
-                std::cout << "❌ Invalid input. Enter a number 1-5: ";
+                std::cout << "Nope,
+Nuh Uh, Invalid input. Enter a number 1-5: ";
                 std::cin.clear();
                 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
             }
